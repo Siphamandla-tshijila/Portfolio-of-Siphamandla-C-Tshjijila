@@ -40,7 +40,7 @@ GitHub allows me to:
 
 I am a final-year Application Development student at Cape Peninsula University of Technology with a foundation in Java, Python and SQL. I have experience developing academic software projects and applying object-oriented programming, database concepts and structured problem-solving.
 
-I enjoy breaking down complex problems, understanding system requirements and developing practical solutions. I am looking for opportunities to apply my technical knowledge, gain professional experience and continue growing within the IT industry.
+I enjoy breaking down complex problems, understanding system requirements and developing practical solutions. Through my academic studies and workplace exposure, I am developing both my technical abilities and professional skills. I am looking for opportunities to apply my knowledge, gain further experience and grow within the IT industry.
 
 ## EDUCATION
 
@@ -49,6 +49,26 @@ I enjoy breaking down complex problems, understanding system requirements and de
 Diploma in Information and Communication Technology: Application Development  
 2023 – Present  
 Final Year
+
+## WORK EXPERIENCE
+
+### Alteram Solutions (WIL) Programme
+**IT Support - Graduate Intern**  
+October 2026 – Present
+
+Currently gaining professional experience in an IT support environment. This role provides exposure to workplace IT operations and the practical application of technical knowledge.
+
+### Makwande Careers (WIL) Programme
+**Graduate Intern – Digital Solutions**  
+August 2026 – September 2026
+
+Participated in a graduate internship focused on digital solutions and professional development. This experience provided exposure to a professional working environment and the application of technology in business.
+
+### CAPACITI (WIL) Programme
+**Work Integrated Learning **  
+July 2026
+
+Participated in CAPACITI's work-readiness and professional development programme, gaining exposure to workplace expectations, professional development and preparation for the IT industry.
 
 ## TECHNICAL SKILLS
 
@@ -85,19 +105,23 @@ Final Year
 - Adaptability
 - Time management
 - Willingness to learn
+- Professional communication
+- Ability to work in a team environment
 
 ## SELECTED PROJECTS
 
 ### Student Registration System
+
 A Java development project demonstrating my application development and object-oriented programming practice.
 
-Repository:  
+**Repository:**  
 https://github.com/Siphamandla-tshijila/StudentRegistration
 
 ### GenRoid AI
+
 A technical project included in my GitHub portfolio to demonstrate my development work and continued exploration of technology.
 
-Repository:  
+**Repository:**  
 https://github.com/Siphamandla-tshijila/GenRoid-ai
 
 ## CAREER OBJECTIVE
@@ -266,11 +290,11 @@ I learned that publishing a website involves more than writing content. The info
 
 # CONCLUSION
 
-Developing this digital portfolio has allowed me to bring together my academic journey, technical skills, project work and professional development.
+Developing this digital portfolio has allowed me to bring together my academic journey, technical skills, project work, employment experience and professional development.
 
 Through this assessment, I have strengthened my understanding of Markdown, GitHub and GitHub Pages. I have also had an opportunity to reflect on my communication skills and prepare myself for professional interviews.
 
-As I move towards completing my Diploma in ICT: Application Development, I intend to continue developing practical solutions, improving my technical abilities and gaining experience in the IT industry.
+My academic and workplace experiences have helped me develop a stronger understanding of the IT industry. As I move towards completing my Diploma in ICT: Application Development, I intend to continue developing practical solutions, improving my technical abilities and gaining experience in the IT industry.
 
 **Thank you for visiting my digital portfolio.**
 
@@ -279,3 +303,4 @@ As I move towards completing my Diploma in ICT: Application Development, I inten
 **Siphamandla Tshijila**  
 Final-Year Application Development Student  
 Cape Peninsula University of Technology
+
