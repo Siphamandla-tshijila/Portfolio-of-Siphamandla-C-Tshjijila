@@ -32,6 +32,7 @@ GitHub allows me to:
 
 **Name:** Siphamandla Tshijila  
 **Location:** Cape Town, South Africa  
+**Email:** 231070071@@mycput.ac.za
 **Email:** siphamandlatshijila@gmail.com  
 **GitHub:** https://github.com/Siphamandla-tshijila  
 **LinkedIn:** https://www.linkedin.com/in/siphamandla-tshijila-9b4212244
