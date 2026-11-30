@@ -241,7 +241,7 @@ GitHub Pages is used to publish my digital portfolio online. It allows me to pre
 https://github.com/Siphamandla-tshijila
 
 **Published Portfolio URL:**  
-[Insert your GitHub Pages URL after publishing]
+[https://github.com/Siphamandla-tshijila/Portfolio-of-Siphamandla-C-Tshjijila]
 
 ### Publishing process
 
