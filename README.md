@@ -246,7 +246,7 @@ https://github.com/Siphamandla-tshijila
 https://github.com/Siphamandla-tshijila/Portfolio-of-Siphamandla-C-Tshjijila
 
 **Published Portfolio URL:**  
-[Insert the actual GitHub Pages website URL here]
+[https://github.com/Siphamandla-tshijila/Portfolio-of-Siphamandla-C-Tshjijila]
 
 ### Publishing Process
 
@@ -335,12 +335,10 @@ My contribution focused on the medication-related functionality of the Clinic Ma
 ### Evidence
 
 **Trello Board:**  
-[Insert your actual Clinic Management System Trello board link here]
+[https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/oakexd0ejcutwy8vx81i]
 
 **Supporting evidence:**
 - Screenshot of the Trello board.
-- Screenshot or copy of the team charter.
-- Evidence of assigned team responsibilities.
 
 ## Reflection on the Agile Team Charter
 
@@ -423,16 +421,6 @@ For my assigned Medication Management area, the following are proposed user stor
 - Implement the required record management functionality.
 - Test the functionality.
 
-### Evidence
-
-**Trello Board:**  
-[Insert your actual Clinic Management System Trello board link here]
-
-**Supporting evidence:**
-- Screenshot of user stories.
-- Screenshot of task breakdowns.
-- Evidence showing assigned tasks and their progress.
-
 ## Reflection on User Stories and Tasks
 
 ### Situation
@@ -480,16 +468,6 @@ The following is a proposed product backlog for the Clinic Management System.
 High-priority items represent functionality considered important to the main operation of the Medication Management section.
 
 Medium-priority items support usability, data accuracy and improvements to the system.
-
-### Evidence
-
-**Trello Board:**  
-[Insert your actual Clinic Management System Trello board link here]
-
-**Supporting evidence:**
-- Screenshot of the product backlog.
-- Screenshot showing task priorities.
-- Evidence of backlog items on Trello.
 
 ## Reflection on the Product Backlog
 
@@ -550,16 +528,6 @@ The tasks can be organised in Trello using the following workflow:
 
 Tasks move between these stages as development progresses.
 
-### Evidence
-
-**Trello Board:**  
-[Insert your actual Clinic Management System Trello board link here]
-
-**Supporting evidence:**
-- Screenshot of the sprint backlog.
-- Screenshot of Trello task statuses.
-- Evidence of completed or ongoing tasks.
-
 ## Reflection on the Sprint Backlog
 
 ### Situation
@@ -612,17 +580,6 @@ Some of the important considerations during the Medication Management work inclu
 - Maintaining clear communication within the team.
 - Keeping track of development activities.
 - Ensuring that the functionality meets the identified requirements.
-
-### Evidence
-
-**Trello Board:**  
-[Insert your actual Clinic Management System Trello board link here]
-
-**Supporting evidence:**
-- Screenshots of Trello activity.
-- Task progress records.
-- Sprint updates.
-- Development notes or meeting records, where available.
 
 ## Reflection on the Agile Logbook
 
