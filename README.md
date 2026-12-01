@@ -1,4 +1,5 @@
 
+
 # SIPHAMANDLA TSHIJILA
 ### Final-Year Application Development Student | Software Developer | IT Practitioner
 
@@ -32,8 +33,8 @@ GitHub allows me to:
 
 **Name:** Siphamandla Tshijila  
 **Location:** Cape Town, South Africa  
-**Email:** 231070071@@mycput.ac.za
-**Email:** siphamandlatshijila@gmail.com  
+**CPUT Email:** 231070071@mycput.ac.za  
+**Personal Email:** siphamandlatshijila@gmail.com  
 **GitHub:** https://github.com/Siphamandla-tshijila  
 **LinkedIn:** https://www.linkedin.com/in/siphamandla-tshijila-9b4212244
 
@@ -53,20 +54,20 @@ Final Year
 
 ## WORK EXPERIENCE
 
-### Alteram Solutions (WIL) Programme
-**IT Support - Graduate Intern**  
+### Alteram Solutions (WIL Programme)
+**IT Support – Graduate Intern**  
 October 2026 – Present
 
 Currently gaining professional experience in an IT support environment. This role provides exposure to workplace IT operations and the practical application of technical knowledge.
 
-### Makwande Careers (WIL) Programme
+### Makwande Careers (WIL Programme)
 **Graduate Intern – Digital Solutions**  
 August 2026 – September 2026
 
 Participated in a graduate internship focused on digital solutions and professional development. This experience provided exposure to a professional working environment and the application of technology in business.
 
-### CAPACITI (WIL) Programme
-**Work Integrated Learning **  
+### CAPACITI (WIL Programme)
+**Work Integrated Learning**  
 July 2026
 
 Participated in CAPACITI's work-readiness and professional development programme, gaining exposure to workplace expectations, professional development and preparation for the IT industry.
@@ -170,7 +171,7 @@ Markdown is simple to use, but it can make a significant difference in how infor
 The mock interview was completed as part of my professional development and work-readiness preparation.
 
 **Video evidence:**  
-[https://drive.google.com/file/d/1BMB_VSdI3VRNfuPPQln-Clj2Hy4spt8o/view?usp=sharing]
+[Watch my mock interview](https://drive.google.com/file/d/1BMB_VSdI3VRNfuPPQln-Clj2Hy4spt8o/view?usp=sharing)
 
 The video covers the following interview questions:
 
@@ -236,15 +237,18 @@ The experience highlighted the importance of confidence, preparation and giving 
 
 ## Publishing My Digital Portfolio
 
-GitHub Pages is used to publish my digital portfolio online. It allows me to present my professional information, CV, projects and reflections through a website hosted directly from a GitHub repository.
+GitHub Pages allows me to publish my digital portfolio online. It provides a way to present my professional information, CV, projects and reflections through a website hosted directly from a GitHub repository.
 
-**GitHub Repository:**  
+**GitHub Profile:**  
 https://github.com/Siphamandla-tshijila
 
-**Published Portfolio URL:**  
-[https://github.com/Siphamandla-tshijila/Portfolio-of-Siphamandla-C-Tshjijila]
+**Portfolio Repository:**  
+https://github.com/Siphamandla-tshijila/Portfolio-of-Siphamandla-C-Tshjijila
 
-### Publishing process
+**Published Portfolio URL:**  
+[Insert the actual GitHub Pages website URL here]
+
+### Publishing Process
 
 1. Created and organised the portfolio repository.
 2. Added the Markdown portfolio content.
@@ -277,9 +281,7 @@ I also needed to check the published website, test its links and make sure that 
 
 ### Result
 
-**To be completed after successful publication.**
-
-Once published, I will record the final website address and confirm that the portfolio sections and supporting evidence are accessible.
+Once published, the portfolio provides an online space where my professional information, academic work, projects and supporting evidence can be accessed.
 
 This process demonstrates how GitHub can be used beyond storing source code. It can also help developers present their work and build a professional online presence.
 
@@ -289,13 +291,372 @@ I learned that publishing a website involves more than writing content. The info
 
 ---
 
+# 8. AGILE TEAM CHARTER
+
+## Project: Clinic Management System
+
+### Project Overview
+
+The Clinic Management System is an academic software development project focused on supporting clinic operations through a digital system. The project aims to organise clinic-related processes and make information easier to manage.
+
+The team used Agile principles to organise development activities, divide responsibilities and monitor progress. Trello was used to manage tasks and track the progress of the project.
+
+### Project Purpose
+
+The purpose of the project was to develop a system that supports clinic operations and improves the organisation of information and services.
+
+### Team Values
+
+The team aimed to work according to the following values:
+
+- Collaboration: Working together and supporting one another.
+- Communication: Sharing progress, challenges and updates.
+- Accountability: Taking responsibility for assigned tasks.
+- Respect: Considering team members' ideas and contributions.
+- Continuous improvement: Reviewing work and identifying areas for improvement.
+
+### Working Agreements
+
+The team agreed to:
+
+- Complete assigned tasks within agreed timeframes.
+- Communicate challenges that could affect progress.
+- Keep project information organised.
+- Participate in discussions and planning activities.
+- Review completed tasks before considering them finished.
+- Use Trello to monitor task progress.
+
+### My Responsibility
+
+My assigned area of responsibility was **Medication Management**.
+
+My contribution focused on the medication-related functionality of the Clinic Management System, including identifying the requirements and tasks needed to support medication management.
+
+### Evidence
+
+**Trello Board:**  
+[Insert your actual Clinic Management System Trello board link here]
+
+**Supporting evidence:**
+- Screenshot of the Trello board.
+- Screenshot or copy of the team charter.
+- Evidence of assigned team responsibilities.
+
+## Reflection on the Agile Team Charter
+
+### Situation
+
+During the development of the Clinic Management System, the team needed a shared understanding of the project's purpose, responsibilities and expectations.
+
+### Task
+
+My responsibility was to understand my role within the team and contribute to the development of the Medication Management section.
+
+### Action
+
+I worked within the team's agreed project structure and focused on my assigned area. The Agile team charter provided a framework for understanding responsibilities, communication and collaboration.
+
+### Result
+
+The team charter helped establish a shared understanding of how the project should be approached. It also highlighted the importance of accountability and communication when working on a software development project.
+
+### What I learned
+
+I learned that technical skills alone are not enough to complete a project successfully. A development team also needs clear responsibilities, communication and agreed working practices.
+
+---
+
+# 9. USER STORIES AND TASKS
+
+## Project: Clinic Management System
+
+User stories describe system functionality from the perspective of the people who will use the system.
+
+For my assigned Medication Management area, the following are proposed user stories and related development tasks.
+
+### User Story 1: View Medication Information
+
+**As a** clinic staff member,  
+**I want** to view medication information,  
+**So that** I can access relevant medication details when needed.
+
+**Tasks:**
+- Identify the medication information required.
+- Design the medication information interface.
+- Create the medication information display.
+- Test whether medication details are displayed correctly.
+
+### User Story 2: Add Medication Records
+
+**As a** clinic staff member,  
+**I want** to add medication records,  
+**So that** new medication information can be stored in the system.
+
+**Tasks:**
+- Identify the required medication fields.
+- Design an input form.
+- Implement the functionality for adding medication records.
+- Validate the entered information.
+- Test the process of adding records.
+
+### User Story 3: Update Medication Information
+
+**As a** clinic staff member,  
+**I want** to update medication information,  
+**So that** medication records remain accurate and up to date.
+
+**Tasks:**
+- Create an option to select an existing record.
+- Implement the update functionality.
+- Validate updated information.
+- Test whether changes are saved correctly.
+
+### User Story 4: Manage Medication Records
+
+**As a** clinic staff member,  
+**I want** to manage existing medication records,  
+**So that** medication information can be maintained within the system.
+
+**Tasks:**
+- Display available medication records.
+- Identify records requiring changes.
+- Implement the required record management functionality.
+- Test the functionality.
+
+### Evidence
+
+**Trello Board:**  
+[Insert your actual Clinic Management System Trello board link here]
+
+**Supporting evidence:**
+- Screenshot of user stories.
+- Screenshot of task breakdowns.
+- Evidence showing assigned tasks and their progress.
+
+## Reflection on User Stories and Tasks
+
+### Situation
+
+The Clinic Management System required different features to support its intended users. These features needed to be broken down into smaller development activities.
+
+### Task
+
+My responsibility was to understand the requirements for the Medication Management section and identify the functionality that needed to be developed.
+
+### Action
+
+I used the user story format to describe functionality from the perspective of clinic staff. I then broke each user story into smaller tasks, such as designing interfaces, implementing functionality and testing the results.
+
+### Result
+
+Breaking requirements into user stories and tasks made the development work easier to understand and organise. It also helped identify the smaller activities required to complete a feature.
+
+### What I learned
+
+I learned that user stories help developers understand why a feature is needed, while tasks explain the practical work required to implement it.
+
+---
+
+# 10. PRODUCT BACKLOG
+
+## Project: Clinic Management System
+
+A product backlog is a prioritised list of features, requirements and improvements that need to be completed during the development of a product.
+
+The following is a proposed product backlog for the Clinic Management System.
+
+| ID | Product Backlog Item | Priority |
+|---|---|---|
+| PB01 | Develop the medication management functionality | High |
+| PB02 | Allow clinic staff to add medication records | High |
+| PB03 | Allow clinic staff to view medication information | High |
+| PB04 | Allow clinic staff to update medication records | High |
+| PB05 | Validate medication information entered into the system | Medium |
+| PB06 | Improve the medication management interface | Medium |
+| PB07 | Test medication management functionality | High |
+
+### Backlog Prioritisation
+
+High-priority items represent functionality considered important to the main operation of the Medication Management section.
+
+Medium-priority items support usability, data accuracy and improvements to the system.
+
+### Evidence
+
+**Trello Board:**  
+[Insert your actual Clinic Management System Trello board link here]
+
+**Supporting evidence:**
+- Screenshot of the product backlog.
+- Screenshot showing task priorities.
+- Evidence of backlog items on Trello.
+
+## Reflection on the Product Backlog
+
+### Situation
+
+The Clinic Management System contained different features that needed to be developed and organised.
+
+### Task
+
+The team needed to identify the required functionality and prioritise development activities.
+
+### Action
+
+I considered the requirements of the Medication Management section and organised the proposed features into backlog items. I identified important functionality such as adding, viewing and updating medication records.
+
+### Result
+
+The product backlog provided a structured overview of the work required. It helped make development requirements easier to understand and prioritise.
+
+### What I learned
+
+I learned that a product backlog is not simply a list of tasks. It is a prioritised collection of requirements that helps guide the development of a product.
+
+---
+
+# 11. SPRINT BACKLOG
+
+## Project: Clinic Management System
+
+A sprint backlog is a selection of work from the product backlog that the team plans to complete during a particular sprint.
+
+The following is a proposed sprint backlog for the Medication Management section.
+
+### Sprint Goal
+
+To establish the core Medication Management functionality by identifying requirements, preparing the interface and implementing the basic medication record operations.
+
+### Sprint Tasks
+
+| ID | Sprint Task | Priority |
+|---|---|---|
+| SB01 | Identify medication management requirements | High |
+| SB02 | Identify the information required for medication records | High |
+| SB03 | Design the medication management interface | High |
+| SB04 | Implement adding medication records | High |
+| SB05 | Implement viewing medication records | High |
+| SB06 | Implement updating medication records | Medium |
+| SB07 | Test medication management functionality | High |
+
+### Sprint Workflow
+
+The tasks can be organised in Trello using the following workflow:
+
+1. To Do
+2. In Progress
+3. Review
+4. Done
+
+Tasks move between these stages as development progresses.
+
+### Evidence
+
+**Trello Board:**  
+[Insert your actual Clinic Management System Trello board link here]
+
+**Supporting evidence:**
+- Screenshot of the sprint backlog.
+- Screenshot of Trello task statuses.
+- Evidence of completed or ongoing tasks.
+
+## Reflection on the Sprint Backlog
+
+### Situation
+
+The project required the team to organise development work into manageable activities.
+
+### Task
+
+The objective was to identify the tasks that needed attention during a sprint and organise them according to their importance.
+
+### Action
+
+I broke the Medication Management requirements into smaller development tasks. These included identifying requirements, designing the interface, implementing medication record functionality and testing the features.
+
+Trello provided a visual way to organise tasks according to their progress.
+
+### Result
+
+The sprint backlog helped make the development activities more manageable. It also provided a clearer view of what needed to be completed and which tasks were still in progress.
+
+### What I learned
+
+I learned that sprint planning helps teams focus on a specific set of development activities instead of attempting to complete everything at once.
+
+---
+
+# 12. AGILE LOGBOOK
+
+## Project: Clinic Management System
+
+An Agile logbook is used to record project activities, progress, challenges and reflections during development.
+
+The following logbook provides a structure for documenting activities related to my Medication Management responsibilities.
+
+| Activity | Description | Outcome |
+|---|---|---|
+| Requirement identification | Identified the functionality required for Medication Management. | Better understanding of the feature requirements. |
+| Task breakdown | Divided requirements into smaller development tasks. | Development activities became easier to organise. |
+| Interface planning | Considered the information and layout required for medication records. | Established an initial interface direction. |
+| Development planning | Organised the proposed tasks according to priority. | Clearer understanding of the work required. |
+| Testing preparation | Identified functionality that would require testing. | Established areas to check during testing. |
+| Progress tracking | Used Trello to organise and monitor project tasks. | Improved visibility of task progress. |
+
+### Challenges and Improvements
+
+Some of the important considerations during the Medication Management work included:
+
+- Understanding the required medication information.
+- Breaking larger requirements into manageable tasks.
+- Maintaining clear communication within the team.
+- Keeping track of development activities.
+- Ensuring that the functionality meets the identified requirements.
+
+### Evidence
+
+**Trello Board:**  
+[Insert your actual Clinic Management System Trello board link here]
+
+**Supporting evidence:**
+- Screenshots of Trello activity.
+- Task progress records.
+- Sprint updates.
+- Development notes or meeting records, where available.
+
+## Reflection on the Agile Logbook
+
+### Situation
+
+During the Clinic Management System project, development activities needed to be organised and monitored.
+
+### Task
+
+The objective was to keep track of project activities and understand the progress of the Medication Management work.
+
+### Action
+
+I identified the main activities involved in the Medication Management section and organised them into a logbook structure. Trello was used as the visual project management tool to help monitor tasks and their progress.
+
+### Result
+
+The logbook structure provided a way to document development activities, identify challenges and reflect on progress.
+
+### What I learned
+
+I learned that recording project activities is important because it creates a record of decisions, progress and challenges. It also makes it easier to review what has been completed and identify what still needs attention.
+
+---
+
 # CONCLUSION
 
 Developing this digital portfolio has allowed me to bring together my academic journey, technical skills, project work, employment experience and professional development.
 
-Through this assessment, I have strengthened my understanding of Markdown, GitHub and GitHub Pages. I have also had an opportunity to reflect on my communication skills and prepare myself for professional interviews.
+Through this portfolio, I have strengthened my understanding of Markdown, GitHub, GitHub Pages and Agile project management. I have also had an opportunity to reflect on my communication skills, prepare for professional interviews and demonstrate my understanding of software development practices.
 
-My academic and workplace experiences have helped me develop a stronger understanding of the IT industry. As I move towards completing my Diploma in ICT: Application Development, I intend to continue developing practical solutions, improving my technical abilities and gaining experience in the IT industry.
+My academic and workplace experiences have helped me develop a stronger understanding of the IT industry. Working on the Clinic Management System also gave me an opportunity to understand how Agile principles and tools such as Trello can support software development.
+
+As I move towards completing my Diploma in ICT: Application Development, I intend to continue developing practical solutions, improving my technical abilities and gaining experience in the IT industry.
 
 **Thank you for visiting my digital portfolio.**
 
@@ -304,4 +665,3 @@ My academic and workplace experiences have helped me develop a stronger understa
 **Siphamandla Tshijila**  
 Final-Year Application Development Student  
 Cape Peninsula University of Technology
-
